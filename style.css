@@ -1,7 +1,6 @@
 
 /* ==========================================
-   GAMEWORLD - GAMING PORTAL
-   PREMIUM DARK NEON DESIGN
+   GAMEWORLD - PREMIUM GAMING PORTAL
 ========================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap');
@@ -9,7 +8,6 @@
 :root {
     --background: #090914;
     --surface: #11111f;
-    --surface-light: #19192b;
     --purple: #8b5cf6;
     --blue: #38bdf8;
     --white: #ffffff;
@@ -35,8 +33,7 @@ a {
     color: inherit;
 }
 
-button,
-input {
+button, input {
     font: inherit;
 }
 
@@ -54,8 +51,8 @@ input {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(9, 9, 20, .96);
-    border-bottom: 1px solid rgba(139, 92, 246, .18);
+    background: rgba(9,9,20,.96);
+    border-bottom: 1px solid rgba(139,92,246,.18);
     backdrop-filter: blur(15px);
 }
 
@@ -89,8 +86,8 @@ input {
 .nav-button {
     padding: 13px 21px;
     border-radius: 7px;
-    background: linear-gradient(100deg, #8b5cf6, #6366f1);
-    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(100deg,#8b5cf6,#6366f1);
+    font-family: 'Orbitron',sans-serif;
     font-size: 10px;
     font-weight: 800;
     transition: .3s;
@@ -107,11 +104,10 @@ input {
     justify-content: space-between;
     gap: 35px;
     overflow: hidden;
+
     background:
-        radial-gradient(ellipse at 80% 50%,
-            rgba(109, 40, 217, .23), transparent 45%),
-        radial-gradient(ellipse at 10% 20%,
-            rgba(56, 189, 248, .08), transparent 40%);
+        radial-gradient(ellipse at 80% 50%,rgba(109,40,217,.23),transparent 45%),
+        radial-gradient(ellipse at 10% 20%,rgba(56,189,248,.08),transparent 40%);
 }
 
 .hero-content {
@@ -123,15 +119,15 @@ input {
 .tag {
     display: inline-block;
     color: #b99bff;
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 11px;
     letter-spacing: 3px;
     margin-bottom: 23px;
 }
 
 .hero h1 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(42px, 6vw, 78px);
+    font-family: 'Orbitron',sans-serif;
+    font-size: clamp(42px,6vw,78px);
     line-height: 1.15;
     font-weight: 900;
     letter-spacing: -3px;
@@ -139,7 +135,7 @@ input {
 
 .hero h1 span {
     color: var(--purple);
-    text-shadow: 0 0 30px rgba(139, 92, 246, .5);
+    text-shadow: 0 0 30px rgba(139,92,246,.5);
 }
 
 .hero-content p {
@@ -154,9 +150,9 @@ input {
     display: inline-block;
     padding: 16px 28px;
     border-radius: 6px;
-    background: linear-gradient(100deg, #8b5cf6, #5b50df);
+    background: linear-gradient(100deg,#8b5cf6,#5b50df);
     color: white;
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1px;
@@ -166,11 +162,11 @@ input {
 .main-button:hover,
 .nav-button:hover {
     transform: translateY(-3px);
-    box-shadow: 0 0 25px rgba(139, 92, 246, .5);
+    box-shadow: 0 0 25px rgba(139,92,246,.5);
 }
 
 
-/* HERO ANIMATION */
+/* HERO DECORATION */
 
 .hero-decoration {
     width: 380px;
@@ -184,13 +180,13 @@ input {
 .controller {
     z-index: 2;
     font-size: 145px;
-    filter: drop-shadow(0 0 35px rgba(139, 92, 246, .7));
+    filter: drop-shadow(0 0 35px rgba(139,92,246,.7));
     animation: floating 4s ease-in-out infinite;
 }
 
 .orbit {
     position: absolute;
-    border: 1px solid rgba(139, 92, 246, .35);
+    border: 1px solid rgba(139,92,246,.35);
     border-radius: 50%;
 }
 
@@ -203,17 +199,17 @@ input {
 .orbit-two {
     width: 390px;
     height: 390px;
-    border-color: rgba(56, 189, 248, .2);
+    border-color: rgba(56,189,248,.2);
     animation: rotate 22s linear infinite reverse;
 }
 
 @keyframes floating {
-    0%, 100% { transform: translateY(0); }
+    0%,100% { transform: translateY(0); }
     50% { transform: translateY(-20px); }
 }
 
 @keyframes rotate {
-    from { transform: rotate(0deg); }
+    from { transform: rotate(0); }
     to { transform: rotate(360deg); }
 }
 
@@ -222,12 +218,12 @@ input {
 
 .features {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3,1fr);
     gap: 25px;
     padding: 40px 10%;
     background: #10101d;
-    border-top: 1px solid rgba(139, 92, 246, .15);
-    border-bottom: 1px solid rgba(139, 92, 246, .15);
+    border-top: 1px solid rgba(139,92,246,.15);
+    border-bottom: 1px solid rgba(139,92,246,.15);
 }
 
 .feature {
@@ -242,7 +238,7 @@ input {
 }
 
 .feature h3 {
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 12px;
     letter-spacing: 1px;
     margin-bottom: 8px;
@@ -274,8 +270,8 @@ input {
 
 .section-heading h2,
 .about-section h2 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(25px, 4vw, 38px);
+    font-family: 'Orbitron',sans-serif;
+    font-size: clamp(25px,4vw,38px);
     font-weight: 900;
 }
 
@@ -284,7 +280,7 @@ input {
     color: var(--purple);
 }
 
-.section-description {
+.section-heading p {
     color: var(--muted);
     font-size: 18px;
     margin-top: 12px;
@@ -297,7 +293,7 @@ input {
 .game-count strong {
     display: block;
     color: var(--blue);
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 32px;
 }
 
@@ -330,7 +326,7 @@ input {
 
 #gameSearch:focus {
     border-color: var(--purple);
-    box-shadow: 0 0 15px rgba(139, 92, 246, .2);
+    box-shadow: 0 0 15px rgba(139,92,246,.2);
 }
 
 #gameSearch::placeholder {
@@ -338,7 +334,7 @@ input {
 }
 
 
-/* CATEGORY FILTERS */
+/* CATEGORIES */
 
 .categories {
     display: flex;
@@ -363,7 +359,7 @@ input {
     background: var(--purple);
     color: white;
     border-color: var(--purple);
-    box-shadow: 0 0 15px rgba(139, 92, 246, .3);
+    box-shadow: 0 0 15px rgba(139,92,246,.3);
 }
 
 
@@ -371,7 +367,7 @@ input {
 
 .game-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(4,minmax(0,1fr));
     gap: 23px;
 }
 
@@ -399,7 +395,7 @@ input {
 .game-card:hover {
     transform: translateY(-7px);
     border-color: var(--purple);
-    box-shadow: 0 12px 35px rgba(139, 92, 246, .2);
+    box-shadow: 0 12px 35px rgba(139,92,246,.2);
 }
 
 .game-art {
@@ -446,7 +442,7 @@ input {
 
 .game-category {
     color: var(--blue);
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 9px;
     letter-spacing: 1.5px;
     font-weight: 700;
@@ -472,7 +468,7 @@ input {
     border-radius: 5px;
     background: transparent;
     color: white;
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 9px;
     font-weight: 800;
     letter-spacing: .8px;
@@ -482,32 +478,32 @@ input {
 
 .play-button:hover {
     background: var(--purple);
-    box-shadow: 0 0 20px rgba(139, 92, 246, .35);
+    box-shadow: 0 0 20px rgba(139,92,246,.35);
 }
 
 
-/* GAME CARD COLORS */
+/* CARD BACKGROUNDS */
 
-.art-1  { background: linear-gradient(135deg,#164e63,#06b6d4); }
-.art-2  { background: linear-gradient(135deg,#312e81,#8b5cf6); }
-.art-3  { background: linear-gradient(135deg,#7c2d12,#f97316); }
-.art-4  { background: linear-gradient(135deg,#14532d,#22c55e); }
-.art-5  { background: linear-gradient(135deg,#991b1b,#ef4444); }
-.art-6  { background: linear-gradient(135deg,#581c87,#a855f7); }
-.art-7  { background: linear-gradient(135deg,#713f12,#ca8a04); }
-.art-8  { background: linear-gradient(135deg,#164e63,#2563eb); }
-.art-9  { background: linear-gradient(135deg,#14532d,#84cc16); }
-.art-10 { background: linear-gradient(135deg,#831843,#db2777); }
-.art-11 { background: linear-gradient(135deg,#713f12,#f59e0b); }
-.art-12 { background: linear-gradient(135deg,#422006,#a16207); }
-.art-13 { background: linear-gradient(135deg,#064e3b,#10b981); }
-.art-14 { background: linear-gradient(135deg,#334155,#6366f1); }
-.art-15 { background: linear-gradient(135deg,#172554,#3b82f6); }
-.art-16 { background: linear-gradient(135deg,#7f1d1d,#dc2626); }
-.art-17 { background: linear-gradient(135deg,#581c87,#c084fc); }
-.art-18 { background: linear-gradient(135deg,#064e3b,#22c55e); }
-.art-19 { background: linear-gradient(135deg,#0f766e,#14b8a6); }
-.art-20 { background: linear-gradient(135deg,#3730a3,#38bdf8); }
+.art-1  { background:linear-gradient(135deg,#164e63,#06b6d4); }
+.art-2  { background:linear-gradient(135deg,#312e81,#8b5cf6); }
+.art-3  { background:linear-gradient(135deg,#7c2d12,#f97316); }
+.art-4  { background:linear-gradient(135deg,#14532d,#22c55e); }
+.art-5  { background:linear-gradient(135deg,#991b1b,#ef4444); }
+.art-6  { background:linear-gradient(135deg,#581c87,#a855f7); }
+.art-7  { background:linear-gradient(135deg,#713f12,#ca8a04); }
+.art-8  { background:linear-gradient(135deg,#164e63,#2563eb); }
+.art-9  { background:linear-gradient(135deg,#14532d,#84cc16); }
+.art-10 { background:linear-gradient(135deg,#831843,#db2777); }
+.art-11 { background:linear-gradient(135deg,#713f12,#f59e0b); }
+.art-12 { background:linear-gradient(135deg,#422006,#a16207); }
+.art-13 { background:linear-gradient(135deg,#064e3b,#10b981); }
+.art-14 { background:linear-gradient(135deg,#334155,#6366f1); }
+.art-15 { background:linear-gradient(135deg,#172554,#3b82f6); }
+.art-16 { background:linear-gradient(135deg,#7f1d1d,#dc2626); }
+.art-17 { background:linear-gradient(135deg,#581c87,#c084fc); }
+.art-18 { background:linear-gradient(135deg,#064e3b,#22c55e); }
+.art-19 { background:linear-gradient(135deg,#0f766e,#14b8a6); }
+.art-20 { background:linear-gradient(135deg,#3730a3,#38bdf8); }
 
 .empty-message {
     display: none;
@@ -519,7 +515,7 @@ input {
 
 
 /* ==========================================
-   GAME MODAL / PLAYER
+   GAME PLAYER
 ========================================== */
 
 .game-modal {
@@ -539,8 +535,8 @@ input {
 }
 
 .game-window {
-    width: min(1250px, 100%);
-    height: min(850px, 92vh);
+    width: min(1250px,100%);
+    height: min(850px,92vh);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -583,7 +579,7 @@ input {
 
 .playing-title strong {
     color: white;
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 12px;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -603,7 +599,7 @@ input {
     border-radius: 6px;
     background: linear-gradient(100deg,#8b5cf6,#5b50df);
     color: white;
-    font-family: 'Orbitron', sans-serif;
+    font-family: 'Orbitron',sans-serif;
     font-size: 9px;
     font-weight: 800;
     cursor: pointer;
@@ -655,8 +651,7 @@ input {
     padding: 95px 20px;
     text-align: center;
     background:
-        radial-gradient(ellipse at center,
-            rgba(109,40,217,.2), transparent 70%),
+        radial-gradient(ellipse at center,rgba(109,40,217,.2),transparent 70%),
         #10101d;
     border-top: 1px solid rgba(139,92,246,.15);
 }
@@ -696,9 +691,7 @@ footer > span {
 }
 
 
-/* ==========================================
-   RESPONSIVE
-========================================== */
+/* RESPONSIVE */
 
 @media(max-width:1100px) {
     .game-grid {
@@ -843,10 +836,6 @@ footer > span {
         flex-shrink: 0;
     }
 
-    .game-screen {
-        min-height: 0;
-    }
-
     footer {
         flex-direction: column;
         padding: 35px 15px;
@@ -855,7 +844,6 @@ footer > span {
 }
 
 @media(max-width:390px) {
-
     .navbar nav {
         gap: 15px;
     }
