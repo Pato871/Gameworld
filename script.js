@@ -1,182 +1,161 @@
 
 /* ==========================================
-   GAMEWORLD
-   20 JUEGOS DE CLASSROOM RESOURCES
+   GAMEWORLD 3.0
+   20 OFFICIAL EMBED GAMES - LIFESIM
 ========================================== */
 
-const BASE = "https://sites.google.com/view/drive-u-7-home/";
+const BASE = "https://lifesim.com";
 
 /* ==========================================
-   BIBLIOTECA DE JUEGOS
+   GAME LIBRARY
 ========================================== */
 
 const games = [
-
     {
-        title: "Nitro Car",
+        title: "2048",
+        category: "puzzle",
+        emoji: "🔢",
+        description: "Combina números hasta llegar a 2048.",
+        slug: "2048"
+    },
+    {
+        title: "Memory",
+        category: "puzzle",
+        emoji: "🧠",
+        description: "Encuentra todas las parejas.",
+        slug: "memory-game"
+    },
+    {
+        title: "Flag Quiz",
+        category: "puzzle",
+        emoji: "🌎",
+        description: "Adivina las banderas del mundo.",
+        slug: "flag-quiz"
+    },
+    {
+        title: "Minesweeper",
+        category: "puzzle",
+        emoji: "💣",
+        description: "Encuentra las minas sin explotar.",
+        slug: "minesweeper"
+    },
+    {
+        title: "Sudoku",
+        category: "puzzle",
+        emoji: "🔢",
+        description: "Resuelve el clásico desafío numérico.",
+        slug: "sudoku"
+    },
+    {
+        title: "Nonogram",
+        category: "puzzle",
+        emoji: "🧩",
+        description: "Descubre dibujos usando números.",
+        slug: "nonogram"
+    },
+    {
+        title: "Mahjong",
+        category: "puzzle",
+        emoji: "🀄",
+        description: "Encuentra fichas iguales.",
+        slug: "mahjong-solitaire"
+    },
+    {
+        title: "Snake",
+        category: "arcade",
+        emoji: "🐍",
+        description: "Come y crece sin chocar contigo.",
+        slug: "snake-game"
+    },
+    {
+        title: "Brick Breaker",
+        category: "arcade",
+        emoji: "🧱",
+        description: "Destruye todos los bloques.",
+        slug: "brick-breaker"
+    },
+    {
+        title: "Dino Runner",
+        category: "arcade",
+        emoji: "🦖",
+        description: "Salta obstáculos y consigue puntos.",
+        slug: "dino-game"
+    },
+    {
+        title: "Stack",
+        category: "arcade",
+        emoji: "🏗️",
+        description: "Construye la torre más alta.",
+        slug: "stack-game"
+    },
+    {
+        title: "Car Game",
         category: "carreras",
         emoji: "🏎️",
-        description: "Velocidad y conducción deportiva.",
-        url: BASE + "nitro-car"
+        description: "Compite en tres circuitos.",
+        slug: "car-game"
     },
-
     {
-        title: "Drift Hunters",
-        category: "carreras",
-        emoji: "🚘",
-        description: "Derrapa y domina las curvas.",
-        url: BASE + "drift-hunters"
-    },
-
-    {
-        title: "Basket Random",
-        category: "deportes",
-        emoji: "🏀",
-        description: "Baloncesto con física impredecible.",
-        url: BASE + "basket-random"
-    },
-
-    {
-        title: "Table Tennis Tour",
-        category: "deportes",
-        emoji: "🏓",
-        description: "Demuestra tu habilidad en tenis de mesa.",
-        url: BASE + "table-tennis-tour"
-    },
-
-    {
-        title: "Football Aim",
-        category: "deportes",
-        emoji: "⚽",
-        description: "Apunta y demuestra tu puntería.",
-        url: BASE + "football-aim"
-    },
-
-    {
-        title: "Ragdoll Freefall",
-        category: "accion",
-        emoji: "🤸",
-        description: "Caídas y desafíos de física.",
-        url: BASE + "ragdoll-freefall"
-    },
-
-    {
-        title: "Death Run",
-        category: "accion",
-        emoji: "💀",
-        description: "Supera obstáculos y trampas.",
-        url: BASE + "death-run"
-    },
-
-    {
-        title: "Bus Simulator",
-        category: "carreras",
-        emoji: "🚌",
-        description: "Conduce un autobús por diferentes rutas.",
-        url: BASE + "bus-simulator"
-    },
-
-    {
-        title: "Football Bros",
-        category: "deportes",
-        emoji: "🏈",
-        description: "Partidos de fútbol americano.",
-        url: BASE + "football-bros"
-    },
-
-    {
-        title: "Basket Bros 27",
-        category: "deportes",
-        emoji: "🏆",
-        description: "Baloncesto competitivo.",
-        url: BASE + "basket-bros-27"
-    },
-
-    {
-        title: "Granny Online",
-        category: "terror",
-        emoji: "👵",
-        description: "Escapa de una casa llena de peligros.",
-        url: BASE + "granny-online"
-    },
-
-    {
-        title: "Dune Dash",
+        title: "Cooking Game",
         category: "arcade",
-        emoji: "🏜️",
-        description: "Domina las dunas y evita chocar.",
-        url: BASE + "dune-dash"
+        emoji: "👨‍🍳",
+        description: "Prepara pedidos en tu restaurante.",
+        slug: "cooking-game"
     },
-
     {
-        title: "Paper.io 2",
+        title: "Pizza Game",
         category: "arcade",
-        emoji: "🟦",
-        description: "Conquista territorio y evita rivales.",
-        url: BASE + "paper-io-2"
+        emoji: "🍕",
+        description: "Prepara pizzas siguiendo los pedidos.",
+        slug: "pizza-game"
     },
-
     {
-        title: "Truck Simulator",
-        category: "carreras",
-        emoji: "🚛",
-        description: "Conduce camiones por carreteras.",
-        url: BASE + "truck-simulator"
+        title: "Cat Game",
+        category: "arcade",
+        emoji: "🐈",
+        description: "Juega con un gato y atrapa juguetes.",
+        slug: "cat-game"
     },
-
     {
-        title: "2048 Snake",
+        title: "Hangman",
         category: "puzzle",
-        emoji: "🐍",
-        description: "Combina números y supera desafíos.",
-        url: BASE + "2048-snake"
+        emoji: "🔤",
+        description: "Adivina palabras letra por letra.",
+        slug: "hangman"
     },
-
     {
-        title: "Real Kart",
-        category: "carreras",
-        emoji: "🏁",
-        description: "Compite en carreras de karts.",
-        url: BASE + "real-kart"
+        title: "Trivia",
+        category: "puzzle",
+        emoji: "❓",
+        description: "Responde preguntas de conocimiento.",
+        slug: "trivia-game"
     },
-
     {
-        title: "Cluster Rush",
-        category: "accion",
-        emoji: "🚚",
-        description: "Salta entre camiones en movimiento.",
-        url: BASE + "cluster-rush"
+        title: "Tic Tac Toe",
+        category: "puzzle",
+        emoji: "⭕",
+        description: "Desafía a la computadora o a un amigo.",
+        slug: "tic-tac-toe"
     },
-
     {
-        title: "Snow Rider",
-        category: "carreras",
-        emoji: "🏂",
-        description: "Deslízate por montañas nevadas.",
-        url: BASE + "snow-rider"
+        title: "Four in a Row",
+        category: "puzzle",
+        emoji: "🔴",
+        description: "Conecta cuatro fichas para ganar.",
+        slug: "four-in-a-row"
     },
-
     {
-        title: "Moto X3M Winter",
-        category: "carreras",
-        emoji: "🏍️",
-        description: "Carreras en pistas heladas.",
-        url: BASE + "moto-x3m-winter"
-    },
-
-    {
-        title: "Soccer Random",
+        title: "Mini Golf",
         category: "deportes",
-        emoji: "⚽",
-        description: "Partidos de fútbol muy divertidos.",
-        url: BASE + "soccer-random"
+        emoji: "⛳",
+        description: "Completa nueve hoyos de minigolf.",
+        slug: "mini-golf"
     }
-
 ];
 
 
 /* ==========================================
-   ELEMENTOS
+   PAGE ELEMENTS
 ========================================== */
 
 const gameGrid = document.getElementById("gameGrid");
@@ -199,7 +178,6 @@ const categoryButtons = [
 
 let activeCategory = "todos";
 
-
 const categoryNames = {
     carreras: "CARRERAS",
     deportes: "DEPORTES",
@@ -211,7 +189,7 @@ const categoryNames = {
 
 
 /* ==========================================
-   CREAR TARJETAS
+   CREATE GAME CARDS
 ========================================== */
 
 function renderGames(list) {
@@ -258,12 +236,30 @@ function renderGames(list) {
         list.length === 0 ? "block" : "none";
 
     gameCount.textContent = list.length;
-
 }
 
 
 /* ==========================================
-   BUSCADOR
+   HIDE EMPTY CATEGORY FILTERS
+========================================== */
+
+categoryButtons.forEach(button => {
+
+    const category = button.dataset.filter;
+
+    if (category !== "todos") {
+
+        button.hidden = !games.some(
+            game => game.category === category
+        );
+
+    }
+
+});
+
+
+/* ==========================================
+   SEARCH
 ========================================== */
 
 function filterGames() {
@@ -272,7 +268,7 @@ function filterGames() {
         .toLowerCase()
         .trim();
 
-    const filteredGames = games.filter(game => {
+    const filtered = games.filter(game => {
 
         const matchesCategory =
             activeCategory === "todos" ||
@@ -284,19 +280,16 @@ function filterGames() {
             game.category.toLowerCase().includes(search);
 
         return matchesCategory && matchesSearch;
-
     });
 
-    renderGames(filteredGames);
-
+    renderGames(filtered);
 }
-
 
 gameSearch.addEventListener("input", filterGames);
 
 
 /* ==========================================
-   FILTROS DE CATEGORÍAS
+   CATEGORY BUTTONS
 ========================================== */
 
 categoryButtons.forEach(button => {
@@ -312,14 +305,13 @@ categoryButtons.forEach(button => {
         activeCategory = button.dataset.filter;
 
         filterGames();
-
     });
 
 });
 
 
 /* ==========================================
-   ABRIR VIDEOJUEGO
+   OPEN ORIGINAL EMBED GAME
 ========================================== */
 
 function openGame(index) {
@@ -328,25 +320,30 @@ function openGame(index) {
 
     if (!game) return;
 
+    const embedURL = `${BASE}/embed/${game.slug}`;
+    const originalURL = `${BASE}/${game.slug}`;
+
     gameTitle.textContent = game.title;
 
-    openExternal.href = game.url;
+    openExternal.href = originalURL;
 
     gameFrame.title = game.title;
-
-    gameFrame.src = game.url;
+    gameFrame.allowFullscreen = true;
+    gameFrame.src = embedURL;
 
     gameModal.classList.add("is-open");
-
     gameModal.setAttribute("aria-hidden", "false");
 
     document.body.style.overflow = "hidden";
 
     fullscreenButton.textContent =
         "⛶ PANTALLA COMPLETA";
-
 }
 
+
+/* ==========================================
+   PLAY BUTTON EVENTS
+========================================== */
 
 gameGrid.addEventListener("click", event => {
 
@@ -354,15 +351,13 @@ gameGrid.addEventListener("click", event => {
 
     if (!button) return;
 
-    const index = Number(button.dataset.index);
-
-    openGame(index);
+    openGame(Number(button.dataset.index));
 
 });
 
 
 /* ==========================================
-   CERRAR JUEGO
+   CLOSE PLAYER
 ========================================== */
 
 async function closeGame() {
@@ -372,13 +367,11 @@ async function closeGame() {
         try {
             await document.exitFullscreen();
         } catch (error) {
-            console.warn("No se pudo cerrar la pantalla completa.", error);
+            console.warn("No se pudo cerrar fullscreen.", error);
         }
-
     }
 
     gameModal.classList.remove("is-open");
-
     gameModal.setAttribute("aria-hidden", "true");
 
     document.body.style.overflow = "";
@@ -387,9 +380,7 @@ async function closeGame() {
 
     fullscreenButton.textContent =
         "⛶ PANTALLA COMPLETA";
-
 }
-
 
 closeButton.addEventListener("click", closeGame);
 
@@ -417,7 +408,7 @@ document.addEventListener("keydown", event => {
 
 
 /* ==========================================
-   PANTALLA COMPLETA
+   FULLSCREEN
 ========================================== */
 
 async function toggleFullscreen() {
@@ -436,19 +427,19 @@ async function toggleFullscreen() {
 
     } catch (error) {
 
-        console.error("Error al activar pantalla completa:", error);
+        console.error("Fullscreen error:", error);
 
         alert(
-            "No se pudo activar la pantalla completa. " +
-            "Prueba el botón ABRIR ORIGINAL."
+            "No se pudo activar pantalla completa. " +
+            "Prueba ABRIR ORIGINAL."
         );
-
     }
-
 }
 
-
-fullscreenButton.addEventListener("click", toggleFullscreen);
+fullscreenButton.addEventListener(
+    "click",
+    toggleFullscreen
+);
 
 
 document.addEventListener("fullscreenchange", () => {
@@ -462,11 +453,11 @@ document.addEventListener("fullscreenchange", () => {
 
 
 /* ==========================================
-   INICIAR GAMEWORLD
+   START GAMEWORLD
 ========================================== */
 
 renderGames(games);
 
-console.log("GAMEWORLD iniciado correctamente.");
-console.log("Total de juegos:", games.length);
-console.log("Biblioteca Classroom Resources conectada.");
+console.log("GAMEWORLD 3.0 iniciado.");
+console.log("Juegos integrados:", games.length);
+console.log("Fuente: LifeSim official embed games.");
