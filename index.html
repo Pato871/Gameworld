@@ -5,277 +5,200 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#090914">
-
     <title>GAMEWORLD | Gaming Portal</title>
-
-    <meta name="description"
-          content="GAMEWORLD - Tu universo de videojuegos online.">
-
+    <meta name="description" content="GAMEWORLD - Tu universo de videojuegos online.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="navbar">
-        <a href="#inicio" class="logo">
-            GAME<span>WORLD</span>
-        </a>
+<header class="navbar">
+    <a href="#inicio" class="logo">GAME<span>WORLD</span></a>
 
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#juegos">Juegos</a>
-            <a href="#acerca">Acerca de</a>
-        </nav>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#juegos">Juegos</a>
+        <a href="#acerca">Acerca de</a>
+    </nav>
 
-        <a href="#juegos" class="nav-button">
-            JUGAR AHORA
-        </a>
-    </header>
+    <a href="#juegos" class="nav-button">JUGAR AHORA</a>
+</header>
 
+<main>
 
-    <main>
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="tag">🎮 WELCOME TO GAMEWORLD</span>
 
-        <section class="hero" id="inicio">
-
-            <div class="hero-content">
-
-                <span class="tag">
-                    🎮 WELCOME TO GAMEWORLD
-                </span>
-
-                <h1>
-                    YOUR WORLD.<br>
-                    <span>YOUR GAMES.</span>
-                </h1>
-
-                <p>
-                    Descubre más de 20 videojuegos,
-                    explora nuevos mundos y disfruta
-                    de tu universo gamer.
-                </p>
-
-                <a href="#juegos" class="main-button">
-                    EXPLORAR JUEGOS →
-                </a>
-
-            </div>
-
-            <div class="hero-decoration">
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="controller">🎮</div>
-            </div>
-
-        </section>
-
-
-        <section class="features">
-
-            <div class="feature">
-                <span>🕹️</span>
-                <h3>20 VIDEOJUEGOS</h3>
-                <p>Una biblioteca gamer para explorar.</p>
-            </div>
-
-            <div class="feature">
-                <span>⚡</span>
-                <h3>JUEGA ONLINE</h3>
-                <p>Juega desde tu navegador.</p>
-            </div>
-
-            <div class="feature">
-                <span>🖥️</span>
-                <h3>PANTALLA COMPLETA</h3>
-                <p>Disfruta cada juego a lo grande.</p>
-            </div>
-
-        </section>
-
-
-        <section class="games-section" id="juegos">
-
-            <div class="section-heading">
-
-                <div>
-                    <span class="tag">GAME LIBRARY</span>
-
-                    <h2>
-                        EXPLORE THE <span>GAMES</span>
-                    </h2>
-
-                    <p class="section-description">
-                        Encuentra tu próximo videojuego favorito.
-                    </p>
-                </div>
-
-                <div class="game-count">
-                    <strong>20</strong>
-                    <span>JUEGOS DISPONIBLES</span>
-                </div>
-
-            </div>
-
-
-            <div class="game-tools">
-
-                <input
-                    type="search"
-                    id="gameSearch"
-                    placeholder="🔍 Buscar un videojuego..."
-                    autocomplete="off"
-                >
-
-                <div class="categories">
-
-                    <button class="category active" data-filter="todos">
-                        Todos
-                    </button>
-
-                    <button class="category" data-filter="carreras">
-                        Carreras
-                    </button>
-
-                    <button class="category" data-filter="accion">
-                        Acción
-                    </button>
-
-                    <button class="category" data-filter="deportes">
-                        Deportes
-                    </button>
-
-                    <button class="category" data-filter="plataformas">
-                        Plataformas
-                    </button>
-
-                    <button class="category" data-filter="puzzle">
-                        Puzzle
-                    </button>
-
-                    <button class="category" data-filter="arcade">
-                        Arcade
-                    </button>
-
-                    <button class="category" data-filter="multiplayer">
-                        Multijugador
-                    </button>
-
-                </div>
-
-            </div>
-
-
-            <div class="game-grid" id="gameGrid">
-
-                <!-- LOS JUEGOS SE GENERAN DESDE script.js -->
-
-            </div>
-
-            <p class="empty-message" id="emptyMessage">
-                No encontramos juegos con ese nombre. 🎮
-            </p>
-
-        </section>
-
-
-        <section class="about-section" id="acerca">
-
-            <span class="tag">
-                WELCOME GAMER
-            </span>
-
-            <h2>
-                THE GAME <span>STARTS HERE.</span>
-            </h2>
+            <h1>
+                YOUR WORLD.<br>
+                <span>YOUR GAMES.</span>
+            </h1>
 
             <p>
-                GAMEWORLD reúne juegos de navegador
-                de diferentes categorías en una sola plataforma.
+                Descubre, explora y juega. 20 videojuegos
+                originales disponibles desde una sola plataforma.
             </p>
 
             <a href="#juegos" class="main-button">
-                DESCUBRIR JUEGOS →
+                EXPLORAR JUEGOS →
             </a>
+        </div>
 
-        </section>
+        <div class="hero-decoration">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="controller">🎮</div>
+        </div>
+    </section>
 
-    </main>
+
+    <section class="features">
+        <div class="feature">
+            <span>🕹️</span>
+            <h3>20 VIDEOJUEGOS</h3>
+            <p>Una biblioteca gamer.</p>
+        </div>
+
+        <div class="feature">
+            <span>⚡</span>
+            <h3>JUEGA ONLINE</h3>
+            <p>Sin instalar juegos.</p>
+        </div>
+
+        <div class="feature">
+            <span>🖥️</span>
+            <h3>PANTALLA COMPLETA</h3>
+            <p>Disfruta a lo grande.</p>
+        </div>
+    </section>
 
 
-    <!-- VENTANA DEL JUEGO -->
+    <section class="games-section" id="juegos">
 
-    <div class="game-modal" id="gameModal" aria-hidden="true">
-
-        <div class="game-window" id="gameWindow">
-
-            <div class="game-toolbar">
-
-                <div class="playing-title">
-                    <span>🎮</span>
-                    <strong id="gameTitle">GAMEWORLD</strong>
-                </div>
-
-                <div class="player-actions">
-
-                    <a
-                        href="#"
-                        id="openExternal"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="open-external">
-                        ABRIR EN OTRA PESTAÑA ↗
-                    </a>
-
-                    <button id="fullscreenButton">
-                        ⛶ PANTALLA COMPLETA
-                    </button>
-
-                    <button
-                        id="closeGame"
-                        class="close-game"
-                        aria-label="Cerrar juego">
-                        ✕
-                    </button>
-
-                </div>
-
+        <div class="section-heading">
+            <div>
+                <span class="tag">GAME LIBRARY</span>
+                <h2>EXPLORE THE <span>GAMES</span></h2>
+                <p>Encuentra tu próximo videojuego favorito.</p>
             </div>
 
+            <div class="game-count">
+                <strong id="gameCount">20</strong>
+                <span>JUEGOS DISPONIBLES</span>
+            </div>
+        </div>
 
-            <div class="game-screen">
 
-                <iframe
-                    id="gameFrame"
-                    src="about:blank"
-                    title="Videojuego GAMEWORLD"
-                    allow="autoplay; fullscreen; gamepad; picture-in-picture"
-                    allowfullscreen
-                    loading="eager"
-                    referrerpolicy="strict-origin-when-cross-origin">
-                </iframe>
+        <div class="game-tools">
+            <input
+                type="search"
+                id="gameSearch"
+                placeholder="🔍 Buscar videojuegos..."
+                autocomplete="off"
+            >
 
+            <div class="categories">
+                <button class="category active" data-filter="todos">Todos</button>
+                <button class="category" data-filter="carreras">Carreras</button>
+                <button class="category" data-filter="deportes">Deportes</button>
+                <button class="category" data-filter="accion">Acción</button>
+                <button class="category" data-filter="arcade">Arcade</button>
+                <button class="category" data-filter="puzzle">Puzzle</button>
+                <button class="category" data-filter="terror">Terror</button>
+            </div>
+        </div>
+
+
+        <div class="game-grid" id="gameGrid"></div>
+
+        <p class="empty-message" id="emptyMessage">
+            No encontramos juegos con ese nombre. 🎮
+        </p>
+
+    </section>
+
+
+    <section class="about-section" id="acerca">
+        <span class="tag">WELCOME GAMER</span>
+        <h2>THE GAME <span>STARTS HERE.</span></h2>
+
+        <p>
+            GAMEWORLD reúne videojuegos de navegador
+            de distintas categorías en un mismo lugar.
+        </p>
+
+        <a href="#juegos" class="main-button">
+            DESCUBRIR JUEGOS →
+        </a>
+    </section>
+
+</main>
+
+
+<!-- REPRODUCTOR -->
+
+<div class="game-modal" id="gameModal" aria-hidden="true">
+
+    <div class="game-window" id="gameWindow">
+
+        <div class="game-toolbar">
+
+            <div class="playing-title">
+                <span>🎮</span>
+                <strong id="gameTitle">GAMEWORLD</strong>
             </div>
 
+            <div class="player-actions">
+
+                <a
+                    href="#"
+                    id="openExternal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="open-external">
+                    ABRIR ORIGINAL ↗
+                </a>
+
+                <button id="fullscreenButton">
+                    ⛶ PANTALLA COMPLETA
+                </button>
+
+                <button
+                    id="closeGame"
+                    class="close-game"
+                    aria-label="Cerrar juego">
+                    ✕
+                </button>
+
+            </div>
+        </div>
+
+
+        <div class="game-screen">
+            <iframe
+                id="gameFrame"
+                src="about:blank"
+                title="Videojuego GAMEWORLD"
+                allow="autoplay; fullscreen; gamepad; picture-in-picture"
+                allowfullscreen
+                loading="eager"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
         </div>
 
     </div>
 
-
-    <footer>
-
-        <a href="#inicio" class="logo">
-            GAME<span>WORLD</span>
-        </a>
-
-        <p>
-            © 2026 GAMEWORLD. TODOS LOS DERECHOS RESERVADOS.
-        </p>
-
-        <span>POWERED BY GAMERS 🎮</span>
-
-    </footer>
+</div>
 
 
-    <script src="script.js"></script>
+<footer>
+    <a href="#inicio" class="logo">GAME<span>WORLD</span></a>
+    <p>© 2026 GAMEWORLD. TODOS LOS DERECHOS RESERVADOS.</p>
+    <span>POWERED BY GAMERS 🎮</span>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
