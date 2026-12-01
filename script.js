@@ -1,463 +1,155 @@
 
-/* ==========================================
-   GAMEWORLD 3.0
-   20 OFFICIAL EMBED GAMES - LIFESIM
-========================================== */
-
-const BASE = "https://lifesim.com";
-
-/* ==========================================
-   GAME LIBRARY
-========================================== */
+/* ==================================================
+   GAMEWORLD 4.0
+   OFFICIAL GAMEMONETIZE EMBED LIBRARY
+   20 DIRECT GAME PLAYERS + MIRROR SERVER
+================================================== */
 
 const games = [
+
     {
-        title: "2048",
-        category: "puzzle",
-        emoji: "🔢",
-        description: "Combina números hasta llegar a 2048.",
-        slug: "2048"
+        title: "Mini Soccer 3D",
+        category: "deportes",
+        emoji: "⚽",
+        description: "Partidos de fútbol 4 contra 4.",
+        width: 1280,
+        height: 720,
+        embed: "https://html5.gamemonetize.co/ydb5z2mbz7bd4hfks1vdjrqp0vg91a9a/",
+        mirror: "https://html5.gamemonetize.games/ydb5z2mbz7bd4hfks1vdjrqp0vg91a9a/",
+        page: "https://gamemonetize.com/mini-soccer-3d-game"
     },
+
     {
-        title: "Memory",
-        category: "puzzle",
-        emoji: "🧠",
-        description: "Encuentra todas las parejas.",
-        slug: "memory-game"
+        title: "Animals Kart",
+        category: "carreras",
+        emoji: "🐻",
+        description: "Carreras de karts con animales.",
+        width: 720,
+        height: 1280,
+        embed: "https://html5.gamemonetize.co/7m7z4lgsu1psmos6cki8fkuqrqq18ivt/",
+        mirror: "https://html5.gamemonetize.games/7m7z4lgsu1psmos6cki8fkuqrqq18ivt/",
+        page: "https://gamemonetize.com/animals-kart-game"
     },
+
     {
-        title: "Flag Quiz",
-        category: "puzzle",
-        emoji: "🌎",
-        description: "Adivina las banderas del mundo.",
-        slug: "flag-quiz"
+        title: "Throttle Kings: Dirt Bike",
+        category: "carreras",
+        emoji: "🏍️",
+        description: "Motocross, acrobacias y velocidad.",
+        width: 960,
+        height: 540,
+        embed: "https://html5.gamemonetize.co/yzaomh6alm1t2d53al2gywf8wv1ar9z3/",
+        mirror: "https://html5.gamemonetize.games/yzaomh6alm1t2d53al2gywf8wv1ar9z3/",
+        page: "https://gamemonetize.com/throttle-kings-dirt-bike-game"
     },
+
     {
-        title: "Minesweeper",
-        category: "puzzle",
-        emoji: "💣",
-        description: "Encuentra las minas sin explotar.",
-        slug: "minesweeper"
+        title: "TinyRacers.io",
+        category: "carreras",
+        emoji: "🚗",
+        description: "Carreras de pequeños autos.",
+        width: 1080,
+        height: 720,
+        embed: "https://html5.gamemonetize.co/y12jrygka7dw1w2s224wrqru2jp7jcma/",
+        mirror: "https://html5.gamemonetize.games/y12jrygka7dw1w2s224wrqru2jp7jcma/",
+        page: "https://gamemonetize.com/tinyracers-io-game"
     },
+
     {
-        title: "Sudoku",
-        category: "puzzle",
-        emoji: "🔢",
-        description: "Resuelve el clásico desafío numérico.",
-        slug: "sudoku"
+        title: "Parking School 3D",
+        category: "carreras",
+        emoji: "🅿️",
+        description: "Aprende a estacionar y supera niveles.",
+        width: 1280,
+        height: 720,
+        embed: "https://html5.gamemonetize.co/oebrmrqa1ikt01i97e97k9sn7jwf38w2/",
+        mirror: "https://html5.gamemonetize.games/oebrmrqa1ikt01i97e97k9sn7jwf38w2/",
+        page: "https://gamemonetize.com/parking-school-3d-game"
     },
+
     {
-        title: "Nonogram",
-        category: "puzzle",
-        emoji: "🧩",
-        description: "Descubre dibujos usando números.",
-        slug: "nonogram"
-    },
-    {
-        title: "Mahjong",
-        category: "puzzle",
-        emoji: "🀄",
-        description: "Encuentra fichas iguales.",
-        slug: "mahjong-solitaire"
-    },
-    {
-        title: "Snake",
-        category: "arcade",
-        emoji: "🐍",
-        description: "Come y crece sin chocar contigo.",
-        slug: "snake-game"
-    },
-    {
-        title: "Brick Breaker",
-        category: "arcade",
-        emoji: "🧱",
-        description: "Destruye todos los bloques.",
-        slug: "brick-breaker"
-    },
-    {
-        title: "Dino Runner",
-        category: "arcade",
-        emoji: "🦖",
-        description: "Salta obstáculos y consigue puntos.",
-        slug: "dino-game"
-    },
-    {
-        title: "Stack",
-        category: "arcade",
-        emoji: "🏗️",
-        description: "Construye la torre más alta.",
-        slug: "stack-game"
-    },
-    {
-        title: "Car Game",
+        title: "Torque Trail",
         category: "carreras",
         emoji: "🏎️",
-        description: "Compite en tres circuitos.",
-        slug: "car-game"
+        description: "Desafíos de conducción.",
+        width: 800,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/9qs4z9lrn15alrsrxsznz8txk9zhkyrr/",
+        mirror: "https://html5.gamemonetize.games/9qs4z9lrn15alrsrxsznz8txk9zhkyrr/",
+        page: "https://gamemonetize.com/torque-trail-game"
     },
+
     {
-        title: "Cooking Game",
+        title: "Splash Rivals",
         category: "arcade",
-        emoji: "👨‍🍳",
-        description: "Prepara pedidos en tu restaurante.",
-        slug: "cooking-game"
+        emoji: "💦",
+        description: "Competencia y desafíos acuáticos.",
+        width: 1280,
+        height: 720,
+        embed: "https://html5.gamemonetize.co/d5r16zw4d91gars6an4gh41h3kvtf2ri/",
+        mirror: "https://html5.gamemonetize.games/d5r16zw4d91gars6an4gh41h3kvtf2ri/",
+        page: "https://gamemonetize.com/splash-rivals-game"
     },
+
     {
-        title: "Pizza Game",
-        category: "arcade",
-        emoji: "🍕",
-        description: "Prepara pizzas siguiendo los pedidos.",
-        slug: "pizza-game"
+        title: "Bike Stunt Master",
+        category: "carreras",
+        emoji: "🚵",
+        description: "Acrobacias en motocicleta.",
+        width: 800,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/9m7b1g3apiu7nazxcn863ymcmga4ud3y/",
+        mirror: "https://html5.gamemonetize.games/9m7b1g3apiu7nazxcn863ymcmga4ud3y/",
+        page: "https://gamemonetize.com/bike-stunt-master-mini-rush-game"
     },
+
     {
-        title: "Cat Game",
-        category: "arcade",
-        emoji: "🐈",
-        description: "Juega con un gato y atrapa juguetes.",
-        slug: "cat-game"
+        title: "Monsters Wheels 2",
+        category: "carreras",
+        emoji: "🛻",
+        description: "Autos monstruosos y carreras.",
+        width: 800,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/um26jcww9dpyhc9013umby7n5lklwacq/",
+        mirror: "https://html5.gamemonetize.games/um26jcww9dpyhc9013umby7n5lklwacq/",
+        page: "https://gamemonetize.com/monsters-wheels-2-game"
     },
+
     {
-        title: "Hangman",
-        category: "puzzle",
-        emoji: "🔤",
-        description: "Adivina palabras letra por letra.",
-        slug: "hangman"
+        title: "Taxi Rush",
+        category: "carreras",
+        emoji: "🚕",
+        description: "Conduce tu taxi y completa rutas.",
+        width: 960,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/5jzzwvgh5ljmtvgawdsjtio83tpqry6f/",
+        mirror: "https://html5.gamemonetize.games/5jzzwvgh5ljmtvgawdsjtio83tpqry6f/",
+        page: "https://gamemonetize.com/taxi-rush-game"
     },
+
     {
-        title: "Trivia",
-        category: "puzzle",
-        emoji: "❓",
-        description: "Responde preguntas de conocimiento.",
-        slug: "trivia-game"
+        title: "Going Up Rooftop",
+        category: "accion",
+        emoji: "🏙️",
+        description: "Supera recorridos por los tejados.",
+        width: 960,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/zefxa3eihgcjlrko840mqbn2libfecp5/",
+        mirror: "https://html5.gamemonetize.games/zefxa3eihgcjlrko840mqbn2libfecp5/",
+        page: "https://gamemonetize.com/going-up-rooftop-game"
     },
+
     {
-        title: "Tic Tac Toe",
-        category: "puzzle",
-        emoji: "⭕",
-        description: "Desafía a la computadora o a un amigo.",
-        slug: "tic-tac-toe"
+        title: "City Car Driver",
+        category: "carreras",
+        emoji: "🚘",
+        description: "Conducción en una ciudad 3D.",
+        width: 800,
+        height: 600,
+        embed: "https://html5.gamemonetize.co/qpa3ej5m6reyi16lnwdrkti1may335hp/",
+        mirror: "https://html5.gamemonetize.games/qpa3ej5m6reyi16lnwdrkti1may335hp/",
+        page: "https://gamemonetize.com/city-car-driver-mega-real-sim-game"
     },
+
     {
-        title: "Four in a Row",
-        category: "puzzle",
-        emoji: "🔴",
-        description: "Conecta cuatro fichas para ganar.",
-        slug: "four-in-a-row"
-    },
-    {
-        title: "Mini Golf",
-        category: "deportes",
-        emoji: "⛳",
-        description: "Completa nueve hoyos de minigolf.",
-        slug: "mini-golf"
-    }
-];
-
-
-/* ==========================================
-   PAGE ELEMENTS
-========================================== */
-
-const gameGrid = document.getElementById("gameGrid");
-const gameSearch = document.getElementById("gameSearch");
-const emptyMessage = document.getElementById("emptyMessage");
-const gameCount = document.getElementById("gameCount");
-
-const gameModal = document.getElementById("gameModal");
-const gameWindow = document.getElementById("gameWindow");
-const gameFrame = document.getElementById("gameFrame");
-
-const gameTitle = document.getElementById("gameTitle");
-const fullscreenButton = document.getElementById("fullscreenButton");
-const closeButton = document.getElementById("closeGame");
-const openExternal = document.getElementById("openExternal");
-
-const categoryButtons = [
-    ...document.querySelectorAll(".category")
-];
-
-let activeCategory = "todos";
-
-const categoryNames = {
-    carreras: "CARRERAS",
-    deportes: "DEPORTES",
-    accion: "ACCIÓN",
-    arcade: "ARCADE",
-    puzzle: "PUZZLE",
-    terror: "TERROR"
-};
-
-
-/* ==========================================
-   CREATE GAME CARDS
-========================================== */
-
-function renderGames(list) {
-
-    gameGrid.innerHTML = list.map(game => {
-
-        const index = games.indexOf(game) + 1;
-
-        return `
-            <article class="game-card">
-
-                <div class="game-art art-${index}">
-                    <span class="game-emoji">
-                        ${game.emoji}
-                    </span>
-                </div>
-
-                <div class="game-info">
-
-                    <span class="game-category">
-                        ${categoryNames[game.category]}
-                    </span>
-
-                    <h3>${game.title}</h3>
-
-                    <p>${game.description}</p>
-
-                    <button
-                        class="play-button"
-                        data-index="${games.indexOf(game)}">
-
-                        JUGAR AHORA →
-
-                    </button>
-
-                </div>
-
-            </article>
-        `;
-
-    }).join("");
-
-    emptyMessage.style.display =
-        list.length === 0 ? "block" : "none";
-
-    gameCount.textContent = list.length;
-}
-
-
-/* ==========================================
-   HIDE EMPTY CATEGORY FILTERS
-========================================== */
-
-categoryButtons.forEach(button => {
-
-    const category = button.dataset.filter;
-
-    if (category !== "todos") {
-
-        button.hidden = !games.some(
-            game => game.category === category
-        );
-
-    }
-
-});
-
-
-/* ==========================================
-   SEARCH
-========================================== */
-
-function filterGames() {
-
-    const search = gameSearch.value
-        .toLowerCase()
-        .trim();
-
-    const filtered = games.filter(game => {
-
-        const matchesCategory =
-            activeCategory === "todos" ||
-            game.category === activeCategory;
-
-        const matchesSearch =
-            game.title.toLowerCase().includes(search) ||
-            game.description.toLowerCase().includes(search) ||
-            game.category.toLowerCase().includes(search);
-
-        return matchesCategory && matchesSearch;
-    });
-
-    renderGames(filtered);
-}
-
-gameSearch.addEventListener("input", filterGames);
-
-
-/* ==========================================
-   CATEGORY BUTTONS
-========================================== */
-
-categoryButtons.forEach(button => {
-
-    button.addEventListener("click", () => {
-
-        categoryButtons.forEach(item => {
-            item.classList.remove("active");
-        });
-
-        button.classList.add("active");
-
-        activeCategory = button.dataset.filter;
-
-        filterGames();
-    });
-
-});
-
-
-/* ==========================================
-   OPEN ORIGINAL EMBED GAME
-========================================== */
-
-function openGame(index) {
-
-    const game = games[index];
-
-    if (!game) return;
-
-    const embedURL = `${BASE}/embed/${game.slug}`;
-    const originalURL = `${BASE}/${game.slug}`;
-
-    gameTitle.textContent = game.title;
-
-    openExternal.href = originalURL;
-
-    gameFrame.title = game.title;
-    gameFrame.allowFullscreen = true;
-    gameFrame.src = embedURL;
-
-    gameModal.classList.add("is-open");
-    gameModal.setAttribute("aria-hidden", "false");
-
-    document.body.style.overflow = "hidden";
-
-    fullscreenButton.textContent =
-        "⛶ PANTALLA COMPLETA";
-}
-
-
-/* ==========================================
-   PLAY BUTTON EVENTS
-========================================== */
-
-gameGrid.addEventListener("click", event => {
-
-    const button = event.target.closest(".play-button");
-
-    if (!button) return;
-
-    openGame(Number(button.dataset.index));
-
-});
-
-
-/* ==========================================
-   CLOSE PLAYER
-========================================== */
-
-async function closeGame() {
-
-    if (document.fullscreenElement) {
-
-        try {
-            await document.exitFullscreen();
-        } catch (error) {
-            console.warn("No se pudo cerrar fullscreen.", error);
-        }
-    }
-
-    gameModal.classList.remove("is-open");
-    gameModal.setAttribute("aria-hidden", "true");
-
-    document.body.style.overflow = "";
-
-    gameFrame.src = "about:blank";
-
-    fullscreenButton.textContent =
-        "⛶ PANTALLA COMPLETA";
-}
-
-closeButton.addEventListener("click", closeGame);
-
-
-gameModal.addEventListener("click", event => {
-
-    if (event.target === gameModal) {
-        closeGame();
-    }
-
-});
-
-
-document.addEventListener("keydown", event => {
-
-    if (
-        event.key === "Escape" &&
-        gameModal.classList.contains("is-open") &&
-        !document.fullscreenElement
-    ) {
-        closeGame();
-    }
-
-});
-
-
-/* ==========================================
-   FULLSCREEN
-========================================== */
-
-async function toggleFullscreen() {
-
-    try {
-
-        if (document.fullscreenElement) {
-
-            await document.exitFullscreen();
-
-        } else {
-
-            await gameWindow.requestFullscreen();
-
-        }
-
-    } catch (error) {
-
-        console.error("Fullscreen error:", error);
-
-        alert(
-            "No se pudo activar pantalla completa. " +
-            "Prueba ABRIR ORIGINAL."
-        );
-    }
-}
-
-fullscreenButton.addEventListener(
-    "click",
-    toggleFullscreen
-);
-
-
-document.addEventListener("fullscreenchange", () => {
-
-    fullscreenButton.textContent =
-        document.fullscreenElement
-            ? "✕ SALIR DE PANTALLA COMPLETA"
-            : "⛶ PANTALLA COMPLETA";
-
-});
-
-
-/* ==========================================
-   START GAMEWORLD
-========================================== */
-
-renderGames(games);
-
-console.log("GAMEWORLD 3.0 iniciado.");
-console.log("Juegos integrados:", games.length);
-console.log("Fuente: LifeSim official embed games.");
+        title: "Robot Car Transform Race",
